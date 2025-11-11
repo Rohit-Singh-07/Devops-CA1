@@ -1,0 +1,12 @@
+PatientID,Name,Doctor
+P001,John Smith,Dr. Adams
+P002,Maria Garcia,Dr. Patel
+P003,James Brown,Dr. Lee
+P004,Patricia Johnson,Dr. Nguyen
+P005,Robert Davis,Dr. Wilson
+P006,Linda Martinez,Dr. Taylor
+P007,Michael Anderson,Dr. Thomas
+P008,Elizabeth White,Dr. Harris
+P009,David Thompson,Dr. Clark
+P010,Susan Lewis,Dr. Robinson
+P011,Anjali Singh,Dr. Sharma
